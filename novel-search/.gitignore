@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+data/
+full_pdfs/
+full_index/
+notebook_data/
+*.log
+.pytest_cache/

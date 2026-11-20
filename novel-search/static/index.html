@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ed">
+  <title>Passage — The Potter reading room</title>
+  <link rel="icon" href="/static/art/owl.webp" type="image/webp">
+  <link rel="stylesheet" href="/static/style.css?v=passage-ranking">
+  <script defer src="/static/covers.js"></script>
+  <script defer src="/static/app.js?v=faiss-top-five"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#query">Skip to search</a>
+  <header class="masthead">
+    <a href="#top" class="brand" aria-label="Passage home"><i class="book-logo" aria-hidden="true"></i>Passage<span>.</span></a>
+    <nav aria-label="Reading room navigation"><a href="#search-form" id="nav-search">Search</a><a href="#shelf">Bookshelf</a></nav>
+    <button class="theme-switch" type="button" id="theme-switch" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span id="theme-label">Night mode</span></button>
+  </header>
+  <main class="workspace">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="sky" aria-hidden="true">
+        <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+        <span class="moon-disc"></span>
+        <div class="starfield"><i>✦</i><i>✧</i><i>✦</i><i>✧</i><i>✦</i><i>✴</i><i>✦</i><i>✧</i><i>✦</i></div>
+        <img class="owl" src="/static/art/owl.webp" alt="" fetchpriority="high">
+        <span class="letter-flight"></span>
+      </div>
+      <div class="hero-content">
+        <p class="collection-label"><i aria-hidden="true"></i>The Harry Potter collection</p>
+        <h1 id="hero-title">Search the<br><em>Potterverse.</em></h1>
+        <p class="intro">Remember the scene but not the page? Find it across all seven novels.</p>
+        <form id="search-form" role="search">
+          <label class="sr-only" for="query">Search the book text by name or question</label>
+          <div class="query-row"><i class="lens" aria-hidden="true"></i><input id="query" type="search" placeholder="Where did Harry meet Voldemort?" maxlength="1000" autocomplete="off" required><button id="search-button" type="submit"><span id="search-label">Search</span><span class="enter-mark" aria-hidden="true">↵</span></button></div>
+          <div class="search-tools"><span>In <strong id="search-scope">all books</strong></span><label><span class="sr-only">Search method</span><select id="search-mode"><option value="flat">Exact search</option><option value="hnsw">Approximate search</option></select></label></div>
+        </form>
+      </div>
+    </section>
+    <div class="prompt-strip" id="prompt-strip"><span class="prompt-label">Try a question</span><button id="example-question" type="button" disabled>Who gave Harry the Marauder’s Map?</button><button id="shuffle-question" type="button" aria-label="Show another question" title="Show another question">⤨</button></div>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <div id="jobs" class="jobs" aria-live="polite"></div>
+    <section id="results-section" class="results-section" aria-labelledby="results-title" hidden>
+      <div class="results-heading"><h2 id="results-title" tabindex="-1">Search results</h2><span id="results-time"></span></div>
+      <p class="results-note" id="results-note"></p>
+      <button type="submit" form="search-form" class="link-button" id="find-related" hidden>Search for related passages</button>
+      <div id="results" aria-live="polite"></div>
+      <details id="metrics" class="metrics"><summary>Compare search methods</summary><div id="metrics-values"></div><p>Top-five overlap shows how often the exact and approximate FAISS searches return the same passages.</p></details>
+    </section>
+    <section class="shelf" id="shelf" aria-labelledby="shelf-title">
+      <div class="shelf-heading">
+        <div><h2 id="shelf-title">The bookshelf<span>.</span></h2><p>Pick a volume to search just that book.</p></div>
+        <button class="all-books active" id="all-books" aria-pressed="true"><span class="all-icon" aria-hidden="true">▤</span> All books <span id="book-count">0</span></button>
+      </div>
+      <div id="book-list" class="book-list" aria-label="Search a single book"></div>
+      <div class="shelf-bottom"><span id="passage-count" aria-live="polite">Loading library…</span><button id="add-books" class="link-button" hidden>＋ Add books</button></div>
+      <input type="file" id="file-input" accept=".txt,.epub,.pdf" multiple hidden>
+      <p class="format-note" id="upload-formats" hidden>TXT, EPUB or selectable-text PDF · 25 MB per book</p>
+      <section id="welcome" hidden><p>Your library is empty.</p><button id="welcome-add" class="link-button">Import your first book</button></section>
+      <section class="sample-panel" id="sample-panel" hidden><button id="load-demo" class="link-button">Load sample story</button></section>
+      <section id="suggestions" hidden><button class="link-button" type="button" data-query="Where was the silver key hidden?">Search the sample for the silver key</button></section>
+    </section>
+  </main>
+  <footer><a class="foot-brand" href="#top">Passage.</a><a href="#top">Back to top ↑</a></footer>
+  <dialog id="context-dialog" aria-labelledby="context-title"><div class="dialog-heading"><div><span id="context-location"></span><h2 id="context-title"></h2></div><button id="close-context" aria-label="Close context">×</button></div><div id="context-text"></div><p class="context-note">The highlighted lines are your search result.</p></dialog>
+  <div id="drop-overlay" hidden>Drop your books here</div>
+</body>
+</html>

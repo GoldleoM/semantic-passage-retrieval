@@ -1,0 +1,17 @@
+# Local MS MARCO datasets and generated retrieval artifacts
+/*.tsv
+/*.npy
+/*.faiss
+
+# Python and notebook caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.log

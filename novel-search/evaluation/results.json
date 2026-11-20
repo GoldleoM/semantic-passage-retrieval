@@ -1,0 +1,1404 @@
+{
+  "method": "Exact FAISS cosine similarity",
+  "k": 5,
+  "metrics": {
+    "all": {
+      "answerable": 22,
+      "top1": 6,
+      "hit5": 11,
+      "unsupported": 8,
+      "unsupported_with_results": 8,
+      "median_ms": 7.0
+    },
+    "held_out": {
+      "answerable": 11,
+      "top1": 4,
+      "hit5": 6,
+      "unsupported": 4,
+      "unsupported_with_results": 4,
+      "median_ms": 6.9
+    }
+  },
+  "questions": [
+    {
+      "split": "cal",
+      "query": "What does the Mirror of Erised show someone who looks into it?",
+      "scope": "hp-1",
+      "book": "hp-1",
+      "pages": "172",
+      "evidence": "deepest, most desperate desire",
+      "ms": 9.24,
+      "hits": [
+        {
+          "pid": 512,
+          "book": "hp-1",
+          "page": 172,
+          "cosine": 0.59843,
+          "gold": true
+        },
+        {
+          "pid": 511,
+          "book": "hp-1",
+          "page": 171,
+          "cosine": 0.55653,
+          "gold": false
+        },
+        {
+          "pid": 499,
+          "book": "hp-1",
+          "page": 166,
+          "cosine": 0.51094,
+          "gold": false
+        },
+        {
+          "pid": 513,
+          "book": "hp-1",
+          "page": 172,
+          "cosine": 0.50448,
+          "gold": false
+        },
+        {
+          "pid": 501,
+          "book": "hp-1",
+          "page": 167,
+          "cosine": 0.49818,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "What did Hagrid say would put his three-headed dog to sleep?",
+      "scope": "hp-1",
+      "book": "hp-1",
+      "pages": "213",
+      "evidence": "music.{0,45}sleep",
+      "ms": 20.97,
+      "hits": [
+        {
+          "pid": 665,
+          "book": "hp-1",
+          "page": 222,
+          "cosine": 0.60759,
+          "gold": false
+        },
+        {
+          "pid": 626,
+          "book": "hp-1",
+          "page": 208,
+          "cosine": 0.59813,
+          "gold": false
+        },
+        {
+          "pid": 337,
+          "book": "hp-1",
+          "page": 113,
+          "cosine": 0.59729,
+          "gold": false
+        },
+        {
+          "pid": 334,
+          "book": "hp-1",
+          "page": 112,
+          "cosine": 0.59612,
+          "gold": false
+        },
+        {
+          "pid": 468,
+          "book": "hp-1",
+          "page": 156,
+          "cosine": 0.59278,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "What piece of clothing did Lucius give Dobby that set him free?",
+      "scope": "hp-2",
+      "book": "hp-2",
+      "pages": "291",
+      "evidence": "sock",
+      "ms": 6.66,
+      "hits": [
+        {
+          "pid": 1589,
+          "book": "hp-2",
+          "page": 291,
+          "cosine": 0.66671,
+          "gold": false
+        },
+        {
+          "pid": 1577,
+          "book": "hp-2",
+          "page": 287,
+          "cosine": 0.59492,
+          "gold": false
+        },
+        {
+          "pid": 1189,
+          "book": "hp-2",
+          "page": 151,
+          "cosine": 0.59433,
+          "gold": false
+        },
+        {
+          "pid": 1583,
+          "book": "hp-2",
+          "page": 289,
+          "cosine": 0.59148,
+          "gold": false
+        },
+        {
+          "pid": 1588,
+          "book": "hp-2",
+          "page": 291,
+          "cosine": 0.57535,
+          "gold": true
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "Who gave Harry the Marauder's Map?",
+      "scope": "hp-3",
+      "book": "hp-3",
+      "pages": "159,161,165",
+      "evidence": "your need.s greater|Fred and George never gave|Fred.{0,400}(hand|take|yours)",
+      "ms": 6.66,
+      "hits": [
+        {
+          "pid": 2049,
+          "book": "hp-3",
+          "page": 161,
+          "cosine": 0.64152,
+          "gold": false
+        },
+        {
+          "pid": 2425,
+          "book": "hp-3",
+          "page": 291,
+          "cosine": 0.59527,
+          "gold": false
+        },
+        {
+          "pid": 2260,
+          "book": "hp-3",
+          "page": 232,
+          "cosine": 0.56952,
+          "gold": false
+        },
+        {
+          "pid": 2624,
+          "book": "hp-3",
+          "page": 360,
+          "cosine": 0.56911,
+          "gold": false
+        },
+        {
+          "pid": 2288,
+          "book": "hp-3",
+          "page": 243,
+          "cosine": 0.54835,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "What shape did Harry's Patronus take when he drove away the dementors?",
+      "scope": "hp-3",
+      "book": "hp-3",
+      "pages": "348",
+      "evidence": "was a stag",
+      "ms": 6.54,
+      "hits": [
+        {
+          "pid": 2588,
+          "book": "hp-3",
+          "page": 347,
+          "cosine": 0.68712,
+          "gold": false
+        },
+        {
+          "pid": 2180,
+          "book": "hp-3",
+          "page": 205,
+          "cosine": 0.66577,
+          "gold": false
+        },
+        {
+          "pid": 2159,
+          "book": "hp-3",
+          "page": 197,
+          "cosine": 0.66344,
+          "gold": false
+        },
+        {
+          "pid": 2580,
+          "book": "hp-3",
+          "page": 344,
+          "cosine": 0.6605,
+          "gold": false
+        },
+        {
+          "pid": 2160,
+          "book": "hp-3",
+          "page": 197,
+          "cosine": 0.65834,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "Where did the Triwizard Cup take Harry and Cedric when they touched it?",
+      "scope": "hp-4",
+      "book": "hp-4",
+      "pages": "412,435",
+      "evidence": "graveyard",
+      "ms": 6.38,
+      "hits": [
+        {
+          "pid": 4203,
+          "book": "hp-4",
+          "page": 411,
+          "cosine": 0.72852,
+          "gold": false
+        },
+        {
+          "pid": 4204,
+          "book": "hp-4",
+          "page": 412,
+          "cosine": 0.69462,
+          "gold": true
+        },
+        {
+          "pid": 4202,
+          "book": "hp-4",
+          "page": 411,
+          "cosine": 0.66454,
+          "gold": false
+        },
+        {
+          "pid": 4197,
+          "book": "hp-4",
+          "page": 410,
+          "cosine": 0.65361,
+          "gold": false
+        },
+        {
+          "pid": 4193,
+          "book": "hp-4",
+          "page": 409,
+          "cosine": 0.64375,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "Who can see thestrals according to Hagrid's lesson?",
+      "scope": "hp-5",
+      "book": "hp-5",
+      "pages": "401",
+      "evidence": "seen death",
+      "ms": 6.89,
+      "hits": [
+        {
+          "pid": 6339,
+          "book": "hp-5",
+          "page": 618,
+          "cosine": 0.53638,
+          "gold": false
+        },
+        {
+          "pid": 6338,
+          "book": "hp-5",
+          "page": 617,
+          "cosine": 0.5329,
+          "gold": false
+        },
+        {
+          "pid": 5953,
+          "book": "hp-5",
+          "page": 493,
+          "cosine": 0.53045,
+          "gold": false
+        },
+        {
+          "pid": 5326,
+          "book": "hp-5",
+          "page": 287,
+          "cosine": 0.52708,
+          "gold": false
+        },
+        {
+          "pid": 5654,
+          "book": "hp-5",
+          "page": 395,
+          "cosine": 0.50529,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "What is the effect of drinking Felix Felicis?",
+      "scope": "hp-6",
+      "book": "hp-6",
+      "pages": "236,237",
+      "evidence": "luck",
+      "ms": 20.87,
+      "hits": [
+        {
+          "pid": 7352,
+          "book": "hp-6",
+          "page": 237,
+          "cosine": 0.61294,
+          "gold": true
+        },
+        {
+          "pid": 7349,
+          "book": "hp-6",
+          "page": 235,
+          "cosine": 0.56134,
+          "gold": false
+        },
+        {
+          "pid": 7350,
+          "book": "hp-6",
+          "page": 236,
+          "cosine": 0.53125,
+          "gold": true
+        },
+        {
+          "pid": 8258,
+          "book": "hp-6",
+          "page": 672,
+          "cosine": 0.46661,
+          "gold": false
+        },
+        {
+          "pid": 8228,
+          "book": "hp-6",
+          "page": 659,
+          "cosine": 0.44699,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "Where does a bezoar come from?",
+      "scope": "",
+      "book": "hp-6",
+      "pages": "478",
+      "evidence": "stomach of a goat",
+      "ms": 15.67,
+      "hits": [
+        {
+          "pid": 7852,
+          "book": "hp-6",
+          "page": 479,
+          "cosine": 0.49235,
+          "gold": false
+        },
+        {
+          "pid": 328,
+          "book": "hp-1",
+          "page": 110,
+          "cosine": 0.48093,
+          "gold": false
+        },
+        {
+          "pid": 7849,
+          "book": "hp-6",
+          "page": 478,
+          "cosine": 0.44206,
+          "gold": true
+        },
+        {
+          "pid": 7851,
+          "book": "hp-6",
+          "page": 479,
+          "cosine": 0.39839,
+          "gold": false
+        },
+        {
+          "pid": 330,
+          "book": "hp-1",
+          "page": 111,
+          "cosine": 0.3969,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "What did Dumbledore leave Ron in his will?",
+      "scope": "hp-7",
+      "book": "hp-7",
+      "pages": "68,255",
+      "evidence": "deluminator",
+      "ms": 14.43,
+      "hits": [
+        {
+          "pid": 8892,
+          "book": "hp-7",
+          "page": 68,
+          "cosine": 0.67286,
+          "gold": false
+        },
+        {
+          "pid": 9814,
+          "book": "hp-7",
+          "page": 265,
+          "cosine": 0.63741,
+          "gold": false
+        },
+        {
+          "pid": 8820,
+          "book": "hp-7",
+          "page": 53,
+          "cosine": 0.62831,
+          "gold": false
+        },
+        {
+          "pid": 9536,
+          "book": "hp-7",
+          "page": 207,
+          "cosine": 0.62771,
+          "gold": false
+        },
+        {
+          "pid": 9537,
+          "book": "hp-7",
+          "page": 208,
+          "cosine": 0.62704,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "What words did Harry carve on Dobby's grave?",
+      "scope": "",
+      "book": "hp-7",
+      "pages": "254",
+      "evidence": "here lies dobby",
+      "ms": 15.75,
+      "hits": [
+        {
+          "pid": 9750,
+          "book": "hp-7",
+          "page": 252,
+          "cosine": 0.68276,
+          "gold": false
+        },
+        {
+          "pid": 1194,
+          "book": "hp-2",
+          "page": 152,
+          "cosine": 0.67377,
+          "gold": false
+        },
+        {
+          "pid": 1187,
+          "book": "hp-2",
+          "page": 150,
+          "cosine": 0.66337,
+          "gold": false
+        },
+        {
+          "pid": 3642,
+          "book": "hp-4",
+          "page": 265,
+          "cosine": 0.66115,
+          "gold": false
+        },
+        {
+          "pid": 795,
+          "book": "hp-2",
+          "page": 17,
+          "cosine": 0.6594,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "Who taught Harry how to drive a car?",
+      "scope": "hp-1",
+      "book": "",
+      "pages": "",
+      "evidence": "",
+      "ms": 12.34,
+      "hits": [
+        {
+          "pid": 61,
+          "book": "hp-1",
+          "page": 20,
+          "cosine": 0.49974,
+          "gold": false
+        },
+        {
+          "pid": 409,
+          "book": "hp-1",
+          "page": 137,
+          "cosine": 0.45466,
+          "gold": false
+        },
+        {
+          "pid": 183,
+          "book": "hp-1",
+          "page": 60,
+          "cosine": 0.45273,
+          "gold": false
+        },
+        {
+          "pid": 325,
+          "book": "hp-1",
+          "page": 109,
+          "cosine": 0.43944,
+          "gold": false
+        },
+        {
+          "pid": 118,
+          "book": "hp-1",
+          "page": 39,
+          "cosine": 0.43539,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "What email address did Hermione use to contact Hogwarts?",
+      "scope": "",
+      "book": "",
+      "pages": "",
+      "evidence": "",
+      "ms": 6.97,
+      "hits": [
+        {
+          "pid": 2640,
+          "book": "hp-3",
+          "page": 365,
+          "cosine": 0.59263,
+          "gold": false
+        },
+        {
+          "pid": 3986,
+          "book": "hp-4",
+          "page": 354,
+          "cosine": 0.57376,
+          "gold": false
+        },
+        {
+          "pid": 1948,
+          "book": "hp-3",
+          "page": 123,
+          "cosine": 0.55905,
+          "gold": false
+        },
+        {
+          "pid": 650,
+          "book": "hp-1",
+          "page": 216,
+          "cosine": 0.55895,
+          "gold": false
+        },
+        {
+          "pid": 2641,
+          "book": "hp-3",
+          "page": 365,
+          "cosine": 0.55396,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "Which dragon did Cedric keep as a pet after the tournament?",
+      "scope": "hp-4",
+      "book": "",
+      "pages": "",
+      "evidence": "",
+      "ms": 7.54,
+      "hits": [
+        {
+          "pid": 3479,
+          "book": "hp-4",
+          "page": 221,
+          "cosine": 0.63279,
+          "gold": false
+        },
+        {
+          "pid": 3371,
+          "book": "hp-4",
+          "page": 194,
+          "cosine": 0.56345,
+          "gold": false
+        },
+        {
+          "pid": 4197,
+          "book": "hp-4",
+          "page": 410,
+          "cosine": 0.5601,
+          "gold": false
+        },
+        {
+          "pid": 4158,
+          "book": "hp-4",
+          "page": 400,
+          "cosine": 0.553,
+          "gold": false
+        },
+        {
+          "pid": 3483,
+          "book": "hp-4",
+          "page": 222,
+          "cosine": 0.54978,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "cal",
+      "query": "How much did Ron pay for a ride on a space shuttle?",
+      "scope": "hp-2",
+      "book": "",
+      "pages": "",
+      "evidence": "",
+      "ms": 7.01,
+      "hits": [
+        {
+          "pid": 948,
+          "book": "hp-2",
+          "page": 72,
+          "cosine": 0.39691,
+          "gold": false
+        },
+        {
+          "pid": 1495,
+          "book": "hp-2",
+          "page": 258,
+          "cosine": 0.35377,
+          "gold": false
+        },
+        {
+          "pid": 916,
+          "book": "hp-2",
+          "page": 60,
+          "cosine": 0.34868,
+          "gold": false
+        },
+        {
+          "pid": 917,
+          "book": "hp-2",
+          "page": 61,
+          "cosine": 0.34688,
+          "gold": false
+        },
+        {
+          "pid": 915,
+          "book": "hp-2",
+          "page": 60,
+          "cosine": 0.3459,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "What does the Sorcerer's Stone produce that lets its drinker live forever?",
+      "scope": "hp-1",
+      "book": "hp-1",
+      "pages": "177,208",
+      "evidence": "Elixir of Life",
+      "ms": 6.83,
+      "hits": [
+        {
+          "pid": 527,
+          "book": "hp-1",
+          "page": 177,
+          "cosine": 0.63922,
+          "gold": true
+        },
+        {
+          "pid": 625,
+          "book": "hp-1",
+          "page": 208,
+          "cosine": 0.60776,
+          "gold": true
+        },
+        {
+          "pid": 528,
+          "book": "hp-1",
+          "page": 177,
+          "cosine": 0.43972,
+          "gold": false
+        },
+        {
+          "pid": 556,
+          "book": "hp-1",
+          "page": 185,
+          "cosine": 0.43808,
+          "gold": false
+        },
+        {
+          "pid": 546,
+          "book": "hp-1",
+          "page": 182,
+          "cosine": 0.42566,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "How did Harry destroy Tom Riddle's diary in the Chamber of Secrets?",
+      "scope": "",
+      "book": "hp-2",
+      "pages": "277",
+      "evidence": "basilisk fang.{0,100}plunged",
+      "ms": 6.86,
+      "hits": [
+        {
+          "pid": 1354,
+          "book": "hp-2",
+          "page": 207,
+          "cosine": 0.69504,
+          "gold": false
+        },
+        {
+          "pid": 1561,
+          "book": "hp-2",
+          "page": 282,
+          "cosine": 0.68722,
+          "gold": false
+        },
+        {
+          "pid": 1563,
+          "book": "hp-2",
+          "page": 282,
+          "cosine": 0.65945,
+          "gold": false
+        },
+        {
+          "pid": 10093,
+          "book": "hp-7",
+          "page": 327,
+          "cosine": 0.651,
+          "gold": false
+        },
+        {
+          "pid": 1334,
+          "book": "hp-2",
+          "page": 200,
+          "cosine": 0.65045,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "What name appeared when Tom Marvolo Riddle rearranged the letters of his name?",
+      "scope": "hp-2",
+      "book": "hp-2",
+      "pages": "269",
+      "evidence": "I AM LORD VOLDEMORT",
+      "ms": 6.86,
+      "hits": [
+        {
+          "pid": 1524,
+          "book": "hp-2",
+          "page": 269,
+          "cosine": 0.48682,
+          "gold": true
+        },
+        {
+          "pid": 1563,
+          "book": "hp-2",
+          "page": 282,
+          "cosine": 0.48496,
+          "gold": false
+        },
+        {
+          "pid": 1352,
+          "book": "hp-2",
+          "page": 206,
+          "cosine": 0.46798,
+          "gold": false
+        },
+        {
+          "pid": 1364,
+          "book": "hp-2",
+          "page": 211,
+          "cosine": 0.40777,
+          "gold": false
+        },
+        {
+          "pid": 1328,
+          "book": "hp-2",
+          "page": 198,
+          "cosine": 0.40674,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "What tree did the flying car crash into at Hogwarts?",
+      "scope": "hp-2",
+      "book": "hp-2",
+      "pages": "68,78,181",
+      "evidence": "Whomping Willow",
+      "ms": 13.97,
+      "hits": [
+        {
+          "pid": 825,
+          "book": "hp-2",
+          "page": 29,
+          "cosine": 0.65093,
+          "gold": false
+        },
+        {
+          "pid": 925,
+          "book": "hp-2",
+          "page": 64,
+          "cosine": 0.56676,
+          "gold": false
+        },
+        {
+          "pid": 918,
+          "book": "hp-2",
+          "page": 61,
+          "cosine": 0.56404,
+          "gold": false
+        },
+        {
+          "pid": 1443,
+          "book": "hp-2",
+          "page": 240,
+          "cosine": 0.55445,
+          "gold": false
+        },
+        {
+          "pid": 927,
+          "book": "hp-2",
+          "page": 65,
+          "cosine": 0.54607,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "How many turns did Dumbledore tell Hermione to make before going back in time?",
+      "scope": "hp-3",
+      "book": "hp-3",
+      "pages": "332,354",
+      "evidence": "three turns",
+      "ms": 9.47,
+      "hits": [
+        {
+          "pid": 2546,
+          "book": "hp-3",
+          "page": 332,
+          "cosine": 0.56667,
+          "gold": true
+        },
+        {
+          "pid": 1979,
+          "book": "hp-3",
+          "page": 135,
+          "cosine": 0.55085,
+          "gold": false
+        },
+        {
+          "pid": 2551,
+          "book": "hp-3",
+          "page": 334,
+          "cosine": 0.53333,
+          "gold": false
+        },
+        {
+          "pid": 2640,
+          "book": "hp-3",
+          "page": 365,
+          "cosine": 0.52617,
+          "gold": false
+        },
+        {
+          "pid": 2607,
+          "book": "hp-3",
+          "page": 354,
+          "cosine": 0.51601,
+          "gold": true
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "What plant did Dobby give Harry to help him breathe in the lake?",
+      "scope": "hp-4",
+      "book": "hp-4",
+      "pages": "319,321,347,438",
+      "evidence": "gillyweed",
+      "ms": 6.78,
+      "hits": [
+        {
+          "pid": 2884,
+          "book": "hp-4",
+          "page": 64,
+          "cosine": 0.63653,
+          "gold": false
+        },
+        {
+          "pid": 3852,
+          "book": "hp-4",
+          "page": 319,
+          "cosine": 0.635,
+          "gold": true
+        },
+        {
+          "pid": 3851,
+          "book": "hp-4",
+          "page": 319,
+          "cosine": 0.61236,
+          "gold": true
+        },
+        {
+          "pid": 3785,
+          "book": "hp-4",
+          "page": 301,
+          "cosine": 0.58424,
+          "gold": false
+        },
+        {
+          "pid": 3859,
+          "book": "hp-4",
+          "page": 321,
+          "cosine": 0.56894,
+          "gold": true
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "Where should Harry open the golden egg to hear its clue clearly?",
+      "scope": "hp-4",
+      "book": "hp-4",
+      "pages": "300,301",
+      "evidence": "egg in the water|underwater renditions|heard underwater",
+      "ms": 9.27,
+      "hits": [
+        {
+          "pid": 3535,
+          "book": "hp-4",
+          "page": 235,
+          "cosine": 0.67984,
+          "gold": false
+        },
+        {
+          "pid": 3609,
+          "book": "hp-4",
+          "page": 255,
+          "cosine": 0.64374,
+          "gold": false
+        },
+        {
+          "pid": 3541,
+          "book": "hp-4",
+          "page": 238,
+          "cosine": 0.62286,
+          "gold": false
+        },
+        {
+          "pid": 3808,
+          "book": "hp-4",
+          "page": 307,
+          "cosine": 0.61724,
+          "gold": false
+        },
+        {
+          "pid": 3641,
+          "book": "hp-4",
+          "page": 265,
+          "cosine": 0.59057,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "What room did Dobby suggest for Harry's secret Defence practice?",
+      "scope": "hp-5",
+      "book": "hp-5",
+      "pages": "346,347",
+      "evidence": "Room of Requirement",
+      "ms": 7.31,
+      "hits": [
+        {
+          "pid": 5504,
+          "book": "hp-5",
+          "page": 346,
+          "cosine": 0.66299,
+          "gold": false
+        },
+        {
+          "pid": 5505,
+          "book": "hp-5",
+          "page": 346,
+          "cosine": 0.60628,
+          "gold": true
+        },
+        {
+          "pid": 6110,
+          "book": "hp-5",
+          "page": 543,
+          "cosine": 0.59348,
+          "gold": false
+        },
+        {
+          "pid": 6106,
+          "book": "hp-5",
+          "page": 542,
+          "cosine": 0.58858,
+          "gold": false
+        },
+        {
+          "pid": 6109,
+          "book": "hp-5",
+          "page": 543,
+          "cosine": 0.56891,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "Who identified himself as the Half-Blood Prince during the escape from Hogwarts?",
+      "scope": "hp-6",
+      "book": "hp-6",
+      "pages": "767",
+      "evidence": "Snape.*Half-Blood Prince|Half-Blood Prince.*Snape",
+      "ms": 6.68,
+      "hits": [
+        {
+          "pid": 8543,
+          "book": "hp-6",
+          "page": 806,
+          "cosine": 0.62103,
+          "gold": false
+        },
+        {
+          "pid": 8277,
+          "book": "hp-6",
+          "page": 681,
+          "cosine": 0.59934,
+          "gold": false
+        },
+        {
+          "pid": 7740,
+          "book": "hp-6",
+          "page": 424,
+          "cosine": 0.59541,
+          "gold": false
+        },
+        {
+          "pid": 7368,
+          "book": "hp-6",
+          "page": 245,
+          "cosine": 0.59459,
+          "gold": false
+        },
+        {
+          "pid": 8545,
+          "book": "hp-6",
+          "page": 807,
+          "cosine": 0.5776,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "What was hidden inside the Snitch Dumbledore left to Harry?",
+      "scope": "hp-7",
+      "book": "hp-7",
+      "pages": "368",
+      "evidence": "Snitch.{0,80}Resurrection Stone|Resurrection Stone.{0,80}Snitch",
+      "ms": 6.69,
+      "hits": [
+        {
+          "pid": 10407,
+          "book": "hp-7",
+          "page": 394,
+          "cosine": 0.69595,
+          "gold": false
+        },
+        {
+          "pid": 8909,
+          "book": "hp-7",
+          "page": 71,
+          "cosine": 0.65124,
+          "gold": false
+        },
+        {
+          "pid": 8901,
+          "book": "hp-7",
+          "page": 69,
+          "cosine": 0.63643,
+          "gold": false
+        },
+        {
+          "pid": 9637,
+          "book": "hp-7",
+          "page": 229,
+          "cosine": 0.61333,
+          "gold": false
+        },
+        {
+          "pid": 8902,
+          "book": "hp-7",
+          "page": 70,
+          "cosine": 0.5983,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "What did Harry tell Albus Severus about choosing a Hogwarts house?",
+      "scope": "hp-7",
+      "book": "hp-7",
+      "pages": "397",
+      "evidence": "Sorting Hat takes your choice",
+      "ms": 6.65,
+      "hits": [
+        {
+          "pid": 10423,
+          "book": "hp-7",
+          "page": 397,
+          "cosine": 0.60391,
+          "gold": true
+        },
+        {
+          "pid": 8659,
+          "book": "hp-7",
+          "page": 21,
+          "cosine": 0.58488,
+          "gold": false
+        },
+        {
+          "pid": 10416,
+          "book": "hp-7",
+          "page": 396,
+          "cosine": 0.5675,
+          "gold": false
+        },
+        {
+          "pid": 10422,
+          "book": "hp-7",
+          "page": 397,
+          "cosine": 0.5675,
+          "gold": false
+        },
+        {
+          "pid": 8658,
+          "book": "hp-7",
+          "page": 20,
+          "cosine": 0.56615,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "Which laptop did Harry buy to write his Potions homework?",
+      "scope": "",
+      "book": "",
+      "pages": "",
+      "evidence": "",
+      "ms": 10.35,
+      "hits": [
+        {
+          "pid": 7742,
+          "book": "hp-6",
+          "page": 425,
+          "cosine": 0.57087,
+          "gold": false
+        },
+        {
+          "pid": 8250,
+          "book": "hp-6",
+          "page": 668,
+          "cosine": 0.5695,
+          "gold": false
+        },
+        {
+          "pid": 7662,
+          "book": "hp-6",
+          "page": 387,
+          "cosine": 0.56584,
+          "gold": false
+        },
+        {
+          "pid": 1719,
+          "book": "hp-3",
+          "page": 43,
+          "cosine": 0.55905,
+          "gold": false
+        },
+        {
+          "pid": 8244,
+          "book": "hp-6",
+          "page": 666,
+          "cosine": 0.54946,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "Who won the Hogwarts chess tournament held on the Moon?",
+      "scope": "hp-1",
+      "book": "",
+      "pages": "",
+      "evidence": "",
+      "ms": 10.48,
+      "hits": [
+        {
+          "pid": 681,
+          "book": "hp-1",
+          "page": 227,
+          "cosine": 0.48218,
+          "gold": false
+        },
+        {
+          "pid": 738,
+          "book": "hp-1",
+          "page": 247,
+          "cosine": 0.46389,
+          "gold": false
+        },
+        {
+          "pid": 737,
+          "book": "hp-1",
+          "page": 247,
+          "cosine": 0.44755,
+          "gold": false
+        },
+        {
+          "pid": 432,
+          "book": "hp-1",
+          "page": 145,
+          "cosine": 0.42541,
+          "gold": false
+        },
+        {
+          "pid": 684,
+          "book": "hp-1",
+          "page": 229,
+          "cosine": 0.41955,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "What spell did Professor McGonagall use to turn Harry into a dolphin?",
+      "scope": "hp-3",
+      "book": "",
+      "pages": "",
+      "evidence": "",
+      "ms": 6.5,
+      "hits": [
+        {
+          "pid": 1845,
+          "book": "hp-3",
+          "page": 87,
+          "cosine": 0.55463,
+          "gold": false
+        },
+        {
+          "pid": 2146,
+          "book": "hp-3",
+          "page": 193,
+          "cosine": 0.51758,
+          "gold": false
+        },
+        {
+          "pid": 1936,
+          "book": "hp-3",
+          "page": 119,
+          "cosine": 0.51473,
+          "gold": false
+        },
+        {
+          "pid": 1802,
+          "book": "hp-3",
+          "page": 73,
+          "cosine": 0.50864,
+          "gold": false
+        },
+        {
+          "pid": 2147,
+          "book": "hp-3",
+          "page": 193,
+          "cosine": 0.50528,
+          "gold": false
+        }
+      ]
+    },
+    {
+      "split": "test",
+      "query": "Which medal did Hermione receive for winning the Triwizard Tournament?",
+      "scope": "hp-4",
+      "book": "",
+      "pages": "",
+      "evidence": "",
+      "ms": 6.97,
+      "hits": [
+        {
+          "pid": 3105,
+          "book": "hp-4",
+          "page": 122,
+          "cosine": 0.57158,
+          "gold": false
+        },
+        {
+          "pid": 3295,
+          "book": "hp-4",
+          "page": 173,
+          "cosine": 0.4795,
+          "gold": false
+        },
+        {
+          "pid": 3107,
+          "book": "hp-4",
+          "page": 123,
+          "cosine": 0.47607,
+          "gold": false
+        },
+        {
+          "pid": 4169,
+          "book": "hp-4",
+          "page": 402,
+          "cosine": 0.47465,
+          "gold": false
+        },
+        {
+          "pid": 3583,
+          "book": "hp-4",
+          "page": 248,
+          "cosine": 0.47403,
+          "gold": false
+        }
+      ]
+    }
+  ]
+}

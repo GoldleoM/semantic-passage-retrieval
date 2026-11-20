@@ -1,0 +1,31 @@
+split	query	scope	book	pages	evidence
+cal	What does the Mirror of Erised show someone who looks into it?	hp-1	hp-1	172	deepest, most desperate desire
+cal	What did Hagrid say would put his three-headed dog to sleep?	hp-1	hp-1	213	music.{0,45}sleep
+cal	What piece of clothing did Lucius give Dobby that set him free?	hp-2	hp-2	291	sock
+cal	Who gave Harry the Marauder's Map?	hp-3	hp-3	159,161,165	your need.s greater|Fred and George never gave|Fred.{0,400}(hand|take|yours)
+cal	What shape did Harry's Patronus take when he drove away the dementors?	hp-3	hp-3	348	was a stag
+cal	Where did the Triwizard Cup take Harry and Cedric when they touched it?	hp-4	hp-4	412,435	graveyard
+cal	Who can see thestrals according to Hagrid's lesson?	hp-5	hp-5	401	seen death
+cal	What is the effect of drinking Felix Felicis?	hp-6	hp-6	236,237	luck
+cal	Where does a bezoar come from?		hp-6	478	stomach of a goat
+cal	What did Dumbledore leave Ron in his will?	hp-7	hp-7	68,255	deluminator
+cal	What words did Harry carve on Dobby's grave?		hp-7	254	here lies dobby
+cal	Who taught Harry how to drive a car?	hp-1			
+cal	What email address did Hermione use to contact Hogwarts?				
+cal	Which dragon did Cedric keep as a pet after the tournament?	hp-4			
+cal	How much did Ron pay for a ride on a space shuttle?	hp-2			
+test	What does the Sorcerer's Stone produce that lets its drinker live forever?	hp-1	hp-1	177,208	Elixir of Life
+test	How did Harry destroy Tom Riddle's diary in the Chamber of Secrets?		hp-2	277	basilisk fang.{0,100}plunged
+test	What name appeared when Tom Marvolo Riddle rearranged the letters of his name?	hp-2	hp-2	269	I AM LORD VOLDEMORT
+test	What tree did the flying car crash into at Hogwarts?	hp-2	hp-2	68,78,181	Whomping Willow
+test	How many turns did Dumbledore tell Hermione to make before going back in time?	hp-3	hp-3	332,354	three turns
+test	What plant did Dobby give Harry to help him breathe in the lake?	hp-4	hp-4	319,321,347,438	gillyweed
+test	Where should Harry open the golden egg to hear its clue clearly?	hp-4	hp-4	300,301	egg in the water|underwater renditions|heard underwater
+test	What room did Dobby suggest for Harry's secret Defence practice?	hp-5	hp-5	346,347	Room of Requirement
+test	Who identified himself as the Half-Blood Prince during the escape from Hogwarts?	hp-6	hp-6	767	Snape.*Half-Blood Prince|Half-Blood Prince.*Snape
+test	What was hidden inside the Snitch Dumbledore left to Harry?	hp-7	hp-7	368	Snitch.{0,80}Resurrection Stone|Resurrection Stone.{0,80}Snitch
+test	What did Harry tell Albus Severus about choosing a Hogwarts house?	hp-7	hp-7	397	Sorting Hat takes your choice
+test	Which laptop did Harry buy to write his Potions homework?				
+test	Who won the Hogwarts chess tournament held on the Moon?	hp-1			
+test	What spell did Professor McGonagall use to turn Harry into a dolphin?	hp-3			
+test	Which medal did Hermione receive for winning the Triwizard Tournament?	hp-4			

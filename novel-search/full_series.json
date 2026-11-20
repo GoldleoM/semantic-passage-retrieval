@@ -1,0 +1,58 @@
+[
+  {
+    "book_id": "hp-1",
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "filename": "1 Harry Potter and the Sorcerer_s Stone.pdf",
+    "first_page": 2,
+    "pages": 250,
+    "sha256": "c7feccb8793427339b350b13caa3c592c183ef5a2ffbfc801a765759b02ae0e8"
+  },
+  {
+    "book_id": "hp-2",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "filename": "2 Harry Potter and the Chamber of Secrets.pdf",
+    "first_page": 2,
+    "pages": 294,
+    "sha256": "7f61fc9db0a5a0aeaa9c555db8b602f021c42a6972825f73384d80dbad459f27"
+  },
+  {
+    "book_id": "hp-3",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "filename": "3 Harry Potter and the Prisoner of Azkaban.pdf",
+    "first_page": 2,
+    "pages": 369,
+    "sha256": "4bb9ef38b1ec413747e389c997a7de7b9ed6ac559a0ed2fd642069ab6aa4d8d2"
+  },
+  {
+    "book_id": "hp-4",
+    "title": "Harry Potter and the Goblet of Fire",
+    "filename": "4 Harry Potter and the Goblet of Fire.pdf",
+    "first_page": 4,
+    "pages": 475,
+    "sha256": "a31c691806bed841e1e4c6a7b6477c0f1576dc68705ae54f23873fca435374bd"
+  },
+  {
+    "book_id": "hp-5",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "filename": "5 Harry Potter and the Order of the Phoenix.pdf",
+    "first_page": 1,
+    "pages": 786,
+    "sha256": "dcf6fcf5ab5682c1da4c1f1719c2778203c305ee429fd59b87c54ed1ab3b1214"
+  },
+  {
+    "book_id": "hp-6",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "filename": "Harry Potter and the Half-Blood Prince Book 6.pdf",
+    "first_page": 3,
+    "pages": 827,
+    "sha256": "e58ac053f7488fb3d4bdf796e3ba0013ea9c07b65d51789f56607bfca70f09b5"
+  },
+  {
+    "book_id": "hp-7",
+    "title": "Harry Potter and the Deathly Hallows",
+    "filename": "7 Harry Potter andThe Deathly Hallows.pdf",
+    "first_page": 5,
+    "pages": 399,
+    "sha256": "b7e1835133b11bc4bd37a834abe6ba22e5ed4394cd7fcfb75c4032b1b82c803b"
+  }
+]
